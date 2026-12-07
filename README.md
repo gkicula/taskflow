@@ -22,24 +22,6 @@ Além disso, foi criado e organizado o repositório público no GitHub, estabele
 
 Esta etapa estabelece a base lógica e organizacional para o desenvolvimento progressivo da aplicação TaskFlow nas próximas fases do curso.
 
-## Instalação
-Gostaria de contribuir? Vamos lá!
-
-Para iniciar o desenvolvimento, basta clonar o projeto do GitHub em um diretório:
-```sh
-cd "diretorioDeSuaPreferencia"
-git clone https://github.com/gkicula/taskflow.git
-```
-
-Posteriormente, executar o seguinte comando para baixar as dependências:
-```sh
-npm install - g @angular/cli
-```
-
-E pronto, o projeto já está executável!
-
-
-
 ## Licença
 
 Não se aplica

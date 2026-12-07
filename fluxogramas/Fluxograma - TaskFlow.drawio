@@ -1,0 +1,68 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="T1K24hjLvRM4Xssg7BoM">
+    <mxGraphModel dx="1505" dy="462" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-5" edge="1" parent="1" source="Y3yOYH198jrxrp6gD9Xu-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="mKFAvyb0DboN7M1s_Af1-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Y3yOYH198jrxrp6gD9Xu-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Ler nome da Tarefa" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-3" edge="1" parent="1" source="mKFAvyb0DboN7M1s_Af1-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="Y3yOYH198jrxrp6gD9Xu-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Solicitar nome da tarefa" vertex="1">
+          <mxGeometry height="60" width="120" x="-60" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-7" edge="1" parent="1" source="mKFAvyb0DboN7M1s_Af1-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="mKFAvyb0DboN7M1s_Af1-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-13" connectable="0" parent="mKFAvyb0DboN7M1s_Af1-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;rounded=0;" value="Sim" vertex="1">
+          <mxGeometry relative="1" x="-0.0403" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-9" edge="1" parent="1" source="mKFAvyb0DboN7M1s_Af1-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="mKFAvyb0DboN7M1s_Af1-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-12" connectable="0" parent="mKFAvyb0DboN7M1s_Af1-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;rounded=0;" value="Não" vertex="1">
+          <mxGeometry relative="1" x="-0.1771" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-4" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fontSize=8;fillColor=#ffff88;strokeColor=#36393d;rounded=0;strokeWidth=1;verticalAlign=middle;align=center;" value="&lt;span style=&quot;white-space: normal;&quot;&gt;O nome da tarefa está preenchido?&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="80" x="420" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-16" edge="1" parent="1" source="mKFAvyb0DboN7M1s_Af1-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="mKFAvyb0DboN7M1s_Af1-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Adicionar tarefa à lista" vertex="1">
+          <mxGeometry height="60" width="120" x="600" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-18" edge="1" parent="1" source="mKFAvyb0DboN7M1s_Af1-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="mKFAvyb0DboN7M1s_Af1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Mensagem: &quot;Insira o nome da tarefa&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="400" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-23" edge="1" parent="1" source="mKFAvyb0DboN7M1s_Af1-15" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="mKFAvyb0DboN7M1s_Af1-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Mensagem: &quot;Tarefa inserida com sucesso!&quot;" vertex="1">
+          <mxGeometry height="60" width="120" x="820" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-21" edge="1" parent="1" source="mKFAvyb0DboN7M1s_Af1-20" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="mKFAvyb0DboN7M1s_Af1-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#36393D;strokeWidth=1;arcSize=50;fontSize=13;fontColor=light-dark(#1B1F24,#003366);fillColor=light-dark(#EEF4FF,#7EA6E0);" value="INÍCIO" vertex="1">
+          <mxGeometry height="60" width="120" x="-260" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="mKFAvyb0DboN7M1s_Af1-22" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#36393d;strokeWidth=1;arcSize=50;fontSize=13;fillColor=#cdeb8b;" value="FIM" vertex="1">
+          <mxGeometry height="60" width="120" x="1040" y="250" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
