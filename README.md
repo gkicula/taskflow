@@ -11,8 +11,16 @@ Esse projeto ilustra um gerenciador com frontend em React e backend Node.js
 - Inserir, alterar e deletar cards de senhas
 - Login
 
-## Contribuições
-Novas contribuições são muito apreciadas! Para fazer uma contribuição, lembre-se de incluir testes unitários para as novas classes, juntamente com documentação adequada.
+## Descrição
+_Etapa 01 — Fundamentos e Planeamento_
+
+Nesta primeira etapa do projeto TaskFlow, o foco está na estruturação inicial da aplicação e na aplicação dos fundamentos da lógica de programação.
+
+Foram desenvolvidos dois algoritmos em pseudocódigo, representando as funcionalidades de adicionar e concluir tarefas. Também foi elaborado um fluxograma para representar visualmente o processo de adição de tarefas, incluindo as operações, condições e possíveis caminhos de execução.
+
+Além disso, foi criado e organizado o repositório público no GitHub, estabelecida a estrutura inicial de diretórios e realizada a gestão das alterações através do Git, utilizando commits para registar a evolução do projeto.
+
+Esta etapa estabelece a base lógica e organizacional para o desenvolvimento progressivo da aplicação TaskFlow nas próximas fases do curso.
 
 ## Instalação
 Gostaria de contribuir? Vamos lá!
@@ -29,6 +37,8 @@ npm install - g @angular/cli
 ```
 
 E pronto, o projeto já está executável!
+
+
 
 ## Licença
 

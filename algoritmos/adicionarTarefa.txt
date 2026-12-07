@@ -1,0 +1,12 @@
+INÍCIO
+    LER nomeTarefa
+
+    ENQUANTO (nomeTarefa está vazio)
+        ESCREVER "Insira o nome da tarefa."
+        LER nomeTarefa
+    FIM ENQUANTO
+
+    adicionarTarefa(nomeTarefa)
+
+    ESCREVER "Tarefa adicionada com sucesso!"
+FIM

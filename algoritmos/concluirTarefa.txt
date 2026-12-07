@@ -1,0 +1,19 @@
+
+INÍCIO
+    LER nomeTarefa
+
+    tarefaEncontrada = FALSO
+
+    PARA CADA tarefa EM listaTarefas
+        SE (tarefa.nome = nomeTarefa)
+            tarefa.status = "DONE"
+            tarefaEncontrada = VERDADEIRO
+        FIM SE
+    FIM PARA
+
+    SE (tarefaEncontrada)
+        ESCREVER "Tarefa concluída com sucesso!"
+    SENAO
+        ESCREVER "Tarefa não encontrada."
+    FIM SE
+FIM
