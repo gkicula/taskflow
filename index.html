@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Página de formação em HTML">
+  <link rel="stylesheet" href="styles.css">
+  <title>TaskFlow</title>
+
+</head>
+<body>
+  <header>
+    <h1>TaskFlow</h1>
+    <h2><strong>Gestão de tarefas</strong></h2>
+
+    <nav>
+        <a href="#new-task">Nova tarefa</a>
+        <a href="#list-tasks">Lista de tarefas</a>
+    </nav>
+  </header>
+  <main>
+  <section id="new-task">
+    <form action="/newtask.js" method="post">
+        <h2>Nova tarefa</h2>
+
+        <div class="form-group">
+            <label for="ftask-name">Título da tarefa:</label>
+            <input type="text" id="ftask-name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="fdescription">Descrição:</label>
+            <textarea id="fdescription" name="description"
+                      rows="7" cols="50" required></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="flimit-date">Data limite:</label>
+            <input type="date" id="flimit-date" required>
+        </div>
+
+        <div class="form-group">
+            <label for="fpriority">Prioridade:</label>
+            <select name="priority" id="fpriority" required>
+                <option value="high">Alta</option>
+                <option value="normal">Normal</option>
+                <option value="low">Baixa</option>
+            </select>
+        </div>
+
+        <button type="submit">Adicionar tarefa</button>
+    </form>
+  </section><br>
+  <section id="list-tasks">
+    <table>
+    <caption>Lista de tarefas</caption>
+
+    <thead>
+        <tr>
+            <th scope="col">Título</th>
+            <th scope="col">Descrição</th>
+            <th scope="col">Data limite</th>
+            <th scope="col">Prioridade</th>
+            <th scope="col">Estado</th>
+            <th scope="col">Concluída</th>
+            <th scope="col">Ações</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Estudar HTML</td>
+            <td>Rever a estrutura básica e os principais elementos.</td>
+            <td>15/12/2026</td>
+            <td>Alta</td>
+            <td>Em progresso</td>
+            <td>
+                <input type="checkbox" id="done-1" name="done-1">
+                <label for="done-1">Concluída</label>
+            </td>
+            <td>
+                <input type="button" value="Editar">
+                <input type="button" value="Eliminar">
+            </td>
+        </tr>
+        <tr>
+            <td>Rever os apontamentos</td>
+            <td>Consolidar os conteúdos do Módulo 2.</td>
+            <td>18/12/2026</td>
+            <td>Normal</td>
+            <td>Por iniciar</td>
+            <td>
+                <input type="checkbox" id="done-2" name="done-2">
+                <label for="done-2">Concluída</label>
+            </td>
+            <td>
+                <input type="button" value="Editar">
+                <input type="button" value="Eliminar">
+            </td>
+        </tr>
+        <tr>
+            <td>Preparar o projeto</td>
+            <td>Definir a estrutura do HTML do TaskFlow 2.</td>
+            <td>22/12/2026</td>
+            <td>Alta</td>
+            <td>Por iniciar</td>
+            <td>
+                <input type="checkbox" id="done-3" name="done-3">
+                <label for="done-3">Concluída</label>
+            </td>
+            <td>
+                <input type="button" value="Editar">
+                <input type="button" value="Eliminar">
+            </td>
+        </tr>
+        <!-- As três tarefas -->
+    </tbody>
+    </table>
+
+  </section>
+</main>
+<hr>
+<footer>
+  <p>TaskFlow - Projeto Fullstack</p>
+</footer>
+
+</body>
+</html>

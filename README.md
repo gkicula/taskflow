@@ -5,14 +5,15 @@ _Gestor de tarefas_
 
 O Taskflow é um projeto de desenvolvimento de uma aplicação de gestão de tarefas (Task Management System), cujo objetivo é permitir que os utilizadores organizem, acompanhem e controlem as suas atividades diárias de forma simples e eficiente.
 
-Esse projeto ilustra um gerenciador com frontend em React e backend Node.js
+## Tecnologias utilizadas
 
-## FEATURES
-- Inserir, alterar e deletar cards de senhas
-- Login
+- HTML5
+- CSS3
+- Git
+- GitHub
 
 ## Descrição
-_Etapa 01 — Fundamentos e Planeamento_
+**_Etapa 01 — Fundamentos e Planeamento_**
 
 Nesta primeira etapa do projeto TaskFlow, o foco está na estruturação inicial da aplicação e na aplicação dos fundamentos da lógica de programação.
 
@@ -22,31 +23,20 @@ Além disso, foi criado e organizado o repositório público no GitHub, estabele
 
 Esta etapa estabelece a base lógica e organizacional para o desenvolvimento progressivo da aplicação TaskFlow nas próximas fases do curso.
 
-## Licença
 
-Não se aplica
+**_Etapa 02 — Estrutura HTML_**
 
+Nesta etapa foi desenvolvida a estrutura HTML da aplicação TaskFlow.
 
+Foram implementados os elementos necessários para representar as quatro operações fundamentais de um CRUD:
 
-[//]: # (These are reference links used in the body of this note and get stripped out when the markdown processor does its job. There is no need to format nicely because it shouldn't be seen. Thanks SO - http://stackoverflow.com/questions/4823468/store-comments-in-markdown-syntax)
+*Create:* formulário para criação de tarefas.
 
-   [dill]: <https://github.com/joemccann/dillinger>
-   [git-repo-url]: <https://github.com/joemccann/dillinger.git>
-   [john gruber]: <http://daringfireball.net>
-   [df1]: <http://daringfireball.net/projects/markdown/>
-   [markdown-it]: <https://github.com/markdown-it/markdown-it>
-   [Ace Editor]: <http://ace.ajax.org>
-   [node.js]: <http://nodejs.org>
-   [Twitter Bootstrap]: <http://twitter.github.com/bootstrap/>
-   [jQuery]: <http://jquery.com>
-   [@tjholowaychuk]: <http://twitter.com/tjholowaychuk>
-   [express]: <http://expressjs.com>
-   [AngularJS]: <http://angularjs.org>
-   [Gulp]: <http://gulpjs.com>
+*Read:* tabela para consulta das tarefas existentes.
 
-   [PlDb]: <https://github.com/joemccann/dillinger/tree/master/plugins/dropbox/README.md>
-   [PlGh]: <https://github.com/joemccann/dillinger/tree/master/plugins/github/README.md>
-   [PlGd]: <https://github.com/joemccann/dillinger/tree/master/plugins/googledrive/README.md>
-   [PlOd]: <https://github.com/joemccann/dillinger/tree/master/plugins/onedrive/README.md>
-   [PlMe]: <https://github.com/joemccann/dillinger/tree/master/plugins/medium/README.md>
-   [PlGa]: <https://github.com/RahulHP/dillinger/blob/master/plugins/googleanalytics/README.md>
+*Update:* elementos para edição e alteração do estado das tarefas.
+
+*Delete:* botões para representar a eliminação de tarefas.
+
+A interface inclui campos para título, descrição, data limite e prioridade, bem como uma tabela com tarefas fictícias.
+
